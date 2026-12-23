@@ -1,0 +1,9 @@
+[
+  {"id": "gemini-flash", "label": "Gemini 3 Flash", "provider": "gemini", "model": "gemini-3-flash-preview"},
+  {"id": "gemini-pro", "label": "Gemini 3.1 Pro", "provider": "gemini", "model": "gemini-3.1-pro-preview"},
+  {"id": "claude-sonnet", "label": "Claude Sonnet 5.5", "provider": "anthropic", "model": "claude-sonnet-5-5"},
+  {"id": "claude-opus", "label": "Claude Opus 5.5", "provider": "anthropic", "model": "claude-opus-5-5"},
+  {"id": "claude-haiku", "label": "Claude Haiku 5.5", "provider": "anthropic", "model": "claude-haiku-5-5"},
+  {"id": "gpt-4o-mini", "label": "GPT-4o mini", "provider": "openai", "model": "gpt-4o-mini"},
+  {"id": "gpt-4o", "label": "GPT-4o", "provider": "openai", "model": "gpt-4o"}
+]
